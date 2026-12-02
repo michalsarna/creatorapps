@@ -103,6 +103,9 @@ T = {
             ("Camera", "Live view and RTSP · a panel for each camera · photo, video, time-lapse · the head moved aside."),
             ("Plotters and knives", "AxiDraw · EggBot · HPGL · drag knife · knife library · pen change."),
             ("Protected projects", "Owner and open passwords · XChaCha20-Poly1305 · the creator and the contributors."),
+            ("3D on the graphics card", "OpenGL with an automatic fallback to the processor · works on older computers too · SpaceMouse · a block in 3D in a second."),
+            ("AI assistants (MCP)", "Claude and other assistants draw, open and save projects · design only, no machine · can be switched off."),
+            ("Pictures of projects", "On the start screen · Finder icons on macOS · Linux file browsers · hidden in protected projects."),
             ("Help and looks", "Quick guide (F1) · 18 colour schemes · Superman, Batman and Joker."),
         ],
         "plugins_title": "Plugins",
@@ -196,6 +199,9 @@ T = {
             ("Kamera", "Obraz na żywo i RTSP · panel dla każdej kamery · zdjęcie, wideo, poklatkowe · głowica odsunięta na bok."),
             ("Plotery i noże", "AxiDraw · EggBot · HPGL · nóż wleczony · biblioteka noży · zmiana pisaka."),
             ("Chronione projekty", "Hasło właściciela i hasło otwarcia · XChaCha20-Poly1305 · twórca i współtwórcy."),
+            ("3D na karcie graficznej", "OpenGL z automatycznym przejściem na procesor · działa też na starszych komputerach · SpaceMouse · blok w 3D w sekundę."),
+            ("Asystenci AI (MCP)", "Claude i inni asystenci rysują, otwierają i zapisują projekty · tylko projektowanie, bez maszyny · można wyłączyć."),
+            ("Obrazki projektów", "Na ekranie startowym · ikony w Finderze na macOS · menedżery plików Linuksa · ukryte w chronionych projektach."),
             ("Pomoc i wygląd", "Krótki przewodnik (F1) · 18 schematów kolorów · Superman, Batman i Joker."),
         ],
         "plugins_title": "Wtyczki",
@@ -246,7 +252,10 @@ ICONS = {
     11: '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3Z"/><circle cx="12" cy="13" r="3"/>',
     12: '<path d="m12 19 7-7 3 3-7 7-3-3Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/>',
     13: '<rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" />',
-    14: '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2a10 10 0 0 0 0 20c1.7 0 3-1.3 3-3 0-.8-.3-1.5-.8-2-.5-.5-.8-1.2-.8-2 0-1.7 1.3-3 3-3h2.4c2.3 0 4.2-1.9 4.2-4.2C23 4.3 18 2 12 2Z"/>',
+    14: '<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>',
+    15: '<path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>',
+    16: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><circle cx="10" cy="12" r="2"/><path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22"/>',
+    17: '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2a10 10 0 0 0 0 20c1.7 0 3-1.3 3-3 0-.8-.3-1.5-.8-2-.5-.5-.8-1.2-.8-2 0-1.7 1.3-3 3-3h2.4c2.3 0 4.2-1.9 4.2-4.2C23 4.3 18 2 12 2Z"/>',
 }
 
 
