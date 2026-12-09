@@ -15,6 +15,8 @@ BMC = "https://buymeacoffee.com/michalsarna"
 PLUGINS = "https://michalsarna.github.io/baseCreator-plugins/"
 DRAWING_ROBOT = "https://www.printables.com/model/137296-drawing-robot-arduino-uno-cnc-shield-grbl"
 GH_USER = "https://github.com/michalsarna/"
+# The contact form: a new discussion of the General category of this repository (its form is .github/DISCUSSION_TEMPLATE/general.yml).
+CONTACT = GH_USER + "creatorapps/discussions/new?category=general"
 
 
 def tested(repo):
@@ -50,7 +52,7 @@ T = {
         "skip": "Skip to content",
         "title": "Creator Apps · free software for lasers, CNC mills and pen plotters",
         "desc": "LightCreator, MillCreator and PenCreator: free, open-source design and G-code software for laser engravers, CNC mills and pen plotters, and BaseCreator for drawing without a machine. Windows, macOS and Linux, 38 languages.",
-        "nav": ["Apps", "Together", "Plugins", "Download", "Support"],
+        "nav": ["Apps", "Together", "Plugins", "Download", "Support", "Contact"],
         "hero_kicker": "Free · open source · Windows, macOS, Linux",
         "hero_title": "One family of programs for your <em>laser</em>, <em>CNC mill</em> and <em>pen plotter</em>",
         "hero_text": "Design or import a drawing, give every layer a job, look at the result in the preview and send G-code to the machine. The same window, the same tools and the same shortcuts in all the programs. No machine? BaseCreator is the same editor for drawing alone.",
@@ -136,6 +138,10 @@ T = {
             ("Test on your machine", "and tell how it went, especially plotters and Marlin; the machines tested so far:", [("LightCreator", tested("LightCreator")), ("MillCreator", tested("MillCreator")), ("PenCreator", tested("PenCreator"))]),
             ("Improve a translation", "or add clipart and materials"),
         ],
+        "contact_title": "Contact",
+        "contact_text": "A question, an idea or an offer of cooperation? Write through the form on GitHub: the author gets a notification and answers there. You need a free GitHub account, and the conversation is public, so do not put private data in it.",
+        "contact_btn": "Write to the author",
+        "contact_bug": "Found a bug? The Issues of the program are the best place for it.",
         "footer": "Made by Michał Sarna · MIT or Apache-2.0",
     },
     "pl": {
@@ -146,7 +152,7 @@ T = {
         "skip": "Przejdź do treści",
         "title": "Creator Apps · darmowe programy do laserów, frezarek CNC i ploterów",
         "desc": "LightCreator, MillCreator i PenCreator: darmowe programy open source do projektowania i G-code dla grawerek laserowych, frezarek CNC i ploterów pisakowych, oraz BaseCreator do rysowania bez maszyny. Windows, macOS i Linux, 38 języków.",
-        "nav": ["Programy", "Wspólne", "Wtyczki", "Pobierz", "Wesprzyj"],
+        "nav": ["Programy", "Wspólne", "Wtyczki", "Pobierz", "Wesprzyj", "Kontakt"],
         "hero_kicker": "Za darmo · open source · Windows, macOS, Linux",
         "hero_title": "Jedna rodzina programów do <em>lasera</em>, <em>frezarki CNC</em> i <em>plotera</em>",
         "hero_text": "Narysuj lub zaimportuj projekt, przypisz każdej warstwie zadanie, obejrzyj wynik w podglądzie i wyślij G-code do maszyny. To samo okno, te same narzędzia i te same skróty we wszystkich programach. Nie masz maszyny? BaseCreator to ten sam edytor do samego rysowania.",
@@ -232,6 +238,10 @@ T = {
             ("Przetestuj na swojej maszynie", "i opisz wynik, zwłaszcza plotery i Marlin; dotąd sprawdzone maszyny:", [("LightCreator", tested("LightCreator")), ("MillCreator", tested("MillCreator")), ("PenCreator", tested("PenCreator"))]),
             ("Popraw tłumaczenie", "albo dodaj cliparty i materiały"),
         ],
+        "contact_title": "Kontakt",
+        "contact_text": "Pytanie, pomysł albo propozycja współpracy? Napisz przez formularz na GitHubie: autor dostanie powiadomienie i tam odpowie. Potrzebne jest darmowe konto GitHub, a rozmowa jest publiczna, więc nie wpisuj w niej prywatnych danych.",
+        "contact_btn": "Napisz do autora",
+        "contact_bug": "Znalazłeś błąd? Najlepiej zgłosić go w Issues programu.",
         "footer": "Autor: Michał Sarna · MIT lub Apache-2.0",
     },
 }
@@ -299,7 +309,7 @@ def page(lang):
     t = T[lang]
     up = "../" if t["path"] else ""
     other_href = (up + T[t["other"]]["path"]) or "./"
-    nav_ids = ["apps", "together", "plugins", "download", "support"]
+    nav_ids = ["apps", "together", "plugins", "download", "support", "contact"]
     nav = "".join(f'<a href="#{i}">{esc(n)}</a>' for i, n in zip(nav_ids, t["nav"]))
 
     cards = []
@@ -448,11 +458,20 @@ def page(lang):
       <ul class="plain">{other}</ul>
     </div>
   </section>
+
+  <section id="contact" class="band">
+    <div class="wrap">
+      <h2>{esc(t["contact_title"])}</h2>
+      <p class="sub">{esc(t["contact_text"])}</p>
+      <a class="btn primary big" href="{CONTACT}">✉️ {esc(t["contact_btn"])}</a>
+      <p class="note">{esc(t["contact_bug"])}</p>
+    </div>
+  </section>
 </main>
 
 <footer class="wrap foot">
   <span>{esc(t["footer"])}</span>
-  <span><a href="{GH}LightCreator">LightCreator</a> · <a href="{GH}MillCreator">MillCreator</a> · <a href="{GH}PenCreator">PenCreator</a> · <a href="{GH}baseCreator">BaseCreator</a> · <a href="{BMC}">Buy Me a Coffee</a></span>
+  <span><a href="{GH}LightCreator">LightCreator</a> · <a href="{GH}MillCreator">MillCreator</a> · <a href="{GH}PenCreator">PenCreator</a> · <a href="{GH}baseCreator">BaseCreator</a> · <a href="{BMC}">Buy Me a Coffee</a> · <a href="{CONTACT}">{esc(t["contact_title"])}</a></span>
 </footer>
 </body>
 </html>
