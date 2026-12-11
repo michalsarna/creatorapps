@@ -111,8 +111,8 @@ T = {
             ("Help and looks", "Quick guide (F1) · 18 colour schemes · Superman, Batman and Joker."),
         ],
         "plugins_title": "Plugins",
-        "plugins_text": "Install generators, importers and G-code postprocessors from the official list with one click: Settings → Plugins… → Official plugins. Each one runs in a sandbox and works in every program that can use it.",
-        "plugins_list": ["Circuit boards from KiCad, Gerber, EAGLE and EasyEDA", "Boxes with finger joints for a laser", "Nets of boxes to cut out of card", "Fractals, gears, holes on a circle", "Barcodes, x,y point files", "Postprocessors: line numbers, Mach3 / Mach4 / UCCNC, LinuxCNC"],
+        "plugins_text": "Install generators, importers, G-code postprocessors and product previews from the official list with one click: Settings → Plugins… → Official plugins. Each one runs in a sandbox and works in every program that can use it.",
+        "plugins_list": ["Your design on a T-shirt or a hoodie, XXS–XXXL, front and back (LightCreator, PenCreator)", "Circuit boards from KiCad, Gerber, EAGLE and EasyEDA", "Boxes with finger joints for a laser", "Nets of boxes to cut out of card", "Fractals, gears, holes on a circle", "Barcodes, x,y point files", "Postprocessors: line numbers, Mach3 / Mach4 / UCCNC, LinuxCNC"],
         "plugins_btn": "See all plugins",
         "dl_pkg_title": "Or with a package manager",
         "dl_pkg_rows": [
@@ -211,8 +211,8 @@ T = {
             ("Pomoc i wygląd", "Krótki przewodnik (F1) · 18 schematów kolorów · Superman, Batman i Joker."),
         ],
         "plugins_title": "Wtyczki",
-        "plugins_text": "Generatory, importery i postprocesory G-code instalujesz jednym kliknięciem z oficjalnej listy: Ustawienia → Wtyczki… → Oficjalne wtyczki. Każda działa w piaskownicy i we wszystkich programach, które mogą jej użyć.",
-        "plugins_list": ["Płytki PCB z KiCad, Gerber, EAGLE i EasyEDA", "Pudełka na wczepy do lasera", "Siatki brył do wycięcia z kartonu", "Fraktale, koła zębate, otwory na okręgu", "Kody kreskowe, pliki punktów x,y", "Postprocesory: numery linii, Mach3 / Mach4 / UCCNC, LinuxCNC"],
+        "plugins_text": "Generatory, importery, postprocesory G-code i podglądy na produkcie instalujesz jednym kliknięciem z oficjalnej listy: Ustawienia → Wtyczki… → Oficjalne wtyczki. Każda działa w piaskownicy i we wszystkich programach, które mogą jej użyć.",
+        "plugins_list": ["Twój projekt na koszulce lub bluzie, XXS–XXXL, przód i tył (LightCreator, PenCreator)", "Płytki PCB z KiCad, Gerber, EAGLE i EasyEDA", "Pudełka na wczepy do lasera", "Siatki brył do wycięcia z kartonu", "Fraktale, koła zębate, otwory na okręgu", "Kody kreskowe, pliki punktów x,y", "Postprocesory: numery linii, Mach3 / Mach4 / UCCNC, LinuxCNC"],
         "plugins_btn": "Zobacz wszystkie wtyczki",
         "dl_pkg_title": "Albo przez menedżer pakietów",
         "dl_pkg_rows": [
