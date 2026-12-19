@@ -7,6 +7,8 @@ so GitHub Pages serves the repository as it is.
 import json
 from pathlib import Path
 
+from privacy import PRIVACY, UPDATED
+
 ROOT = Path(__file__).parent
 VERSIONS = json.loads((ROOT / "versions.json").read_text())  # from update_versions.py
 BASE = "https://michalsarna.github.io/creatorapps/"
@@ -471,7 +473,63 @@ def page(lang):
 
 <footer class="wrap foot">
   <span>{esc(t["footer"])}</span>
-  <span><a href="{GH}LightCreator">LightCreator</a> · <a href="{GH}MillCreator">MillCreator</a> · <a href="{GH}PenCreator">PenCreator</a> · <a href="{GH}baseCreator">BaseCreator</a> · <a href="{BMC}">Buy Me a Coffee</a> · <a href="{CONTACT}">{esc(t["contact_title"])}</a></span>
+  <span><a href="{GH}LightCreator">LightCreator</a> · <a href="{GH}MillCreator">MillCreator</a> · <a href="{GH}PenCreator">PenCreator</a> · <a href="{GH}baseCreator">BaseCreator</a> · <a href="{BMC}">Buy Me a Coffee</a> · <a href="{CONTACT}">{esc(t["contact_title"])}</a> · <a href="privacy/">{esc(PRIVACY[lang]["title"])}</a></span>
+</footer>
+</body>
+</html>
+"""
+
+
+def privacy_part(x):
+    """A paragraph, a list or a table of privacy.py."""
+    if isinstance(x, str):
+        return f"<p>{x.replace('{contact}', CONTACT)}</p>"
+    if isinstance(x, list):
+        return "<ul>" + "".join(f"<li>{i}</li>" for i in x) + "</ul>"
+    head = "".join(f'<th scope="col">{c}</th>' for c in x[0])
+    rows = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in x[1:])
+    return f'<div class="table"><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+
+
+def privacy_page(lang):
+    t, p = T[lang], PRIVACY[lang]
+    up = "../../" if t["path"] else "../"
+    other = T[t["other"]]
+    body = "".join(f"\n  <h2>{esc(h)}</h2>\n  " + "\n  ".join(privacy_part(x) for x in parts) for h, parts in p["sections"])
+    return f"""<!doctype html>
+<html lang="{t["html_lang"]}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(p["title"])} · LightCreator, MillCreator, PenCreator, BaseCreator</title>
+<meta name="description" content="{esc(p["desc"])}">
+<link rel="canonical" href="{BASE}{t["path"]}privacy/">
+<link rel="alternate" hreflang="en" href="{BASE}privacy/">
+<link rel="alternate" hreflang="pl" href="{BASE}pl/privacy/">
+<link rel="alternate" hreflang="x-default" href="{BASE}privacy/">
+<meta name="theme-color" content="#1f2125">
+<link rel="icon" href="{up}img/favicon.png">
+<link rel="stylesheet" href="{up}style.css">
+</head>
+<body>
+<a class="skip" href="#main">{esc(t["skip"])}</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../"><img src="{up}img/basecreator.png" alt="" width="32" height="32">Creator Apps</a>
+    <nav></nav>
+    <a class="lang" href="{up}{other["path"]}privacy/" hreflang="{t["other"]}" lang="{t["other"]}">{t["other_label"]}</a>
+  </div>
+</header>
+
+<main id="main" class="wrap legal">
+  <h1>{esc(p["title"])}</h1>
+  <p class="note">LightCreator · MillCreator · PenCreator · BaseCreator. {p["updated"].format(UPDATED[lang])}</p>
+  <p>{p["lead"]}</p>{body}
+</main>
+
+<footer class="wrap foot">
+  <span>{esc(t["footer"])}</span>
+  <span><a href="../">Creator Apps</a> · <a href="{CONTACT}">{esc(t["contact_title"])}</a></span>
 </footer>
 </body>
 </html>
@@ -493,15 +551,20 @@ if __name__ == "__main__":
             )
         out.write_text(html, encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
+        out = ROOT / T[lang]["path"] / "privacy" / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(privacy_page(lang), encoding="utf-8")
+        print("wrote", out.relative_to(ROOT))
 
     # For search engines: both languages, each pointing at the other.
     urls = "".join(
         f"""  <url>
-    <loc>{BASE}{T[lang]["path"]}</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="{BASE}"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="{BASE}pl/"/>
+    <loc>{BASE}{T[lang]["path"]}{sub}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="{BASE}{sub}"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="{BASE}pl/{sub}"/>
   </url>
 """
+        for sub in ("", "privacy/")
         for lang in T
     )
     (ROOT / "sitemap.xml").write_text(

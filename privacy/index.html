@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · LightCreator, MillCreator, PenCreator, BaseCreator</title>
+<meta name="description" content="What LightCreator, MillCreator, PenCreator and BaseCreator keep on your computer, what they send over the network and how to delete it.">
+<link rel="canonical" href="https://michalsarna.github.io/creatorapps/privacy/">
+<link rel="alternate" hreflang="en" href="https://michalsarna.github.io/creatorapps/privacy/">
+<link rel="alternate" hreflang="pl" href="https://michalsarna.github.io/creatorapps/pl/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://michalsarna.github.io/creatorapps/privacy/">
+<meta name="theme-color" content="#1f2125">
+<link rel="icon" href="../img/favicon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../"><img src="../img/basecreator.png" alt="" width="32" height="32">Creator Apps</a>
+    <nav></nav>
+    <a class="lang" href="../pl/privacy/" hreflang="pl" lang="pl">Polski</a>
+  </div>
+</header>
+
+<main id="main" class="wrap legal">
+  <h1>Privacy policy</h1>
+  <p class="note">LightCreator · MillCreator · PenCreator · BaseCreator. In force from 19 December 2026.</p>
+  <p>This policy covers the programs LightCreator, MillCreator, PenCreator and BaseCreator, their official plugins and this website. In short: <strong>your data stays on your computer</strong>. There is no account, no telemetry, no advertising and no analytics, and the author does not receive your projects, settings, pictures or any other data from the programs.</p>
+  <h2>Who is responsible</h2>
+  <p>The programs are made by Michał Sarna as free, open-source software. They run on your computer and have no server of their own, so the author does not collect, store, sell or share personal information from them. You can check this in the source code: <a href="https://github.com/michalsarna/LightCreator">LightCreator</a>, <a href="https://github.com/michalsarna/MillCreator">MillCreator</a>, <a href="https://github.com/michalsarna/PenCreator">PenCreator</a>, <a href="https://github.com/michalsarna/baseCreator">BaseCreator</a>.</p>
+  <h2>What is kept on your computer</h2>
+  <p>The programs keep what they need to work in one folder, which they share:</p>
+  <div class="table"><table><thead><tr><th scope="col">System</th><th scope="col">Folder</th></tr></thead><tbody><tr><td>Windows</td><td><code>%APPDATA%\baseCreator</code></td></tr><tr><td>macOS</td><td><code>~/Library/Application Support/baseCreator</code></td></tr><tr><td>Linux, FreeBSD</td><td><code>$XDG_DATA_HOME/baseCreator</code>, <code>~/.local/share/baseCreator</code></td></tr></tbody></table></div>
+  <ul><li><strong>Settings</strong> of each program (<code>apps/&lt;program&gt;/app.ron</code>): the language and the look, the size of the window, and the list of recently opened files with their paths.</li><li><strong>Devices</strong>, in the same file: the name and the settings of your machines, the serial port or the network address, and the addresses and settings of your cameras. An address of a camera or a machine that has a user name and a password in it is kept as you typed it, not encrypted.</li><li><strong>Your name, e-mail address and a free text</strong> (<code>author.json</code>), only if you type them in under <em>Program options → Author</em>.</li><li><strong>Unsaved work</strong>: a recovery file for a drawing that has no file yet. It is removed when you save or discard the drawing.</li><li><strong>Libraries</strong>: your clipart gallery, materials, bits or pens, layer presets, saved positions, control devices, plugins and copies of the settings of a controller.</li><li><strong>Photos and videos</strong> of a project that has no file yet (<code>camera</code>).</li></ul>
+  <h2>What is in the files you save</h2>
+  <p>Projects, G-code, exports, backups and recordings are saved where you choose. Think of what is in them before you give them to somebody:</p>
+  <ul><li><strong>A project</strong> (<code>.cre</code>) holds the drawing, your notes, the settings of the layers, the name and the size of the machine it was made for, a small picture of the drawing, and who created and edited it: the program, its version, the time and, if you have set them, your name, e-mail address and the free text. The address and the port of the machine and the addresses of the cameras are not written into it. A project can be protected with a password; it is then encrypted.</li><li><strong>A backup</strong> (<em>Help → Download backup…</em>) holds the settings, with the devices, the addresses of the cameras and the recent files, and the clipart gallery.</li><li><strong>Diagnostics</strong> (<em>Help → Export diagnostics (zip)…</em>, in LightCreator, MillCreator and PenCreator) hold the version, the settings of the device and of its controller, the messages exchanged with the machine and the open project (LightCreator) or the last G-code (MillCreator, PenCreator). LightCreator hides the passwords in addresses; <strong>MillCreator and PenCreator write the addresses of the cameras as you typed them, with a password if there is one</strong>, so look through the file before you give it to somebody. The program only saves the file; it is sent nowhere unless you attach it to a report.</li></ul>
+  <h2>Cameras and recordings</h2>
+  <p>A camera is used only when you have set one up, and its picture is read only for the camera view, the overlay under the drawing, the recordings you switch on and the built-in web server described below. An overlay picture is saved in the project with the drawing. Pictures are processed on your computer. Photos, time-lapse pictures and videos are saved next to the project or in the folder you choose, and are never uploaded. A camera in your network (RTSP, HTTP and others) is connected to directly, from your computer to the address you typed; the connection is only as private as the camera makes it, and many cameras send the picture and the password without encryption. If the camera shows people, it is up to you to tell them and to follow the law of your country.</p>
+  <h2>What goes over the network</h2>
+  <p>The programs work without the internet. They connect only here:</p>
+  <div class="table"><table><thead><tr><th scope="col">When</th><th scope="col">Where</th><th scope="col">What is sent</th></tr></thead><tbody><tr><td>The program starts, or you choose <em>Check for updates…</em></td><td>api.github.com (GitHub)</td><td>A question about the newest release, with the name of the program. Can be switched off in <em>Program options</em>.</td></tr><tr><td>The program starts, or you open the list of plugins</td><td>michalsarna.github.io (GitHub Pages)</td><td>A request for the list of official plugins, and the plugin you choose to install. The check at the start can be switched off in the <em>Plugins</em> window.</td></tr><tr><td>You search for clipart online</td><td>api.iconify.design (Iconify)</td><td>The words you search for, and requests for the pictures found.</td></tr><tr><td>You download a picture from an address</td><td>The address you typed</td><td>A request for that file.</td></tr><tr><td>You connect a machine or a camera</td><td>The serial port or the network address you set</td><td>Commands and the job; the camera gets your user name and password if its address has them.</td></tr><tr><td>You click a link (help, download, video…)</td><td>Your web browser</td><td>The browser opens the page.</td></tr></tbody></table></div>
+  <p>As with every connection, the server you connect to sees your IP address. Your drawings, files, settings, name and e-mail address are not part of any of these requests to GitHub or Iconify. What these services do with the requests is in their own rules: see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement of GitHub</a> and <a href="https://iconify.design/">Iconify</a>.</p>
+  <h2>The built-in web server</h2>
+  <p>Each program has a small web server that is <strong>off until you switch it on</strong>. It shows the state of the machine, the project (its name, description and picture) and the cameras (their names, the picture, and the address you typed, with a password if there is one), and can stop or move the machine. It answers only on your own computer unless you allow other computers in the network, and every request needs the access phrase. The connection is not encrypted, so allow it only in a network you trust, and change the phrase first. Nothing is sent to the author or to any other server.</p>
+  <h2>AI assistants (MCP)</h2>
+  <p>If you set up an AI assistant to start a program as an MCP server, the assistant can make and read drawings and open and save projects for you. The program itself sends nothing over the network for this, but what the assistant reads is handled by the assistant and the company behind it, under their rules. It can be switched off in <em>Program options</em>.</p>
+  <h2>Plugins</h2>
+  <p>Plugins are small scripts that run inside the program and have no access to the network or to your files, apart from a file you open with them.</p>
+  <h2>How long it is kept, and how to delete it</h2>
+  <ul><li>Everything stays on your computer until you delete it. Removing a program leaves your settings in place, so that they are there when you install it again.</li><li>To delete the data of one program, close it and delete its folder in <code>apps</code>; to delete everything, delete the whole <code>baseCreator</code> folder. The folder of the programs is listed above.</li><li>The list of recent files can be emptied in the <em>Open recent</em> menu. Your name and e-mail address can be cleared under <em>Program options → Author</em>; in projects you have saved before they stay until you change or delete those files.</li><li>Files you have saved elsewhere (projects, exports, backups, recordings) are yours to delete.</li></ul>
+  <p>The author holds no data about you from the programs, so there is nothing to ask for, correct or delete on the author's side.</p>
+  <h2>This website and reports on GitHub</h2>
+  <p>This website has no cookies, no analytics and no forms. It remembers the chosen language in your browser. It is hosted on GitHub Pages, and GitHub may log the IP address of visitors. When you write an issue or a discussion on GitHub, it is public and is kept by GitHub under its privacy statement; look through what you attach.</p>
+  <h2>Children</h2>
+  <p>The programs are tools for everybody and do not knowingly collect information from anybody, children included.</p>
+  <h2>Changes and questions</h2>
+  <p>When the programs start to keep or send something new, this page is changed and gets a new date. Earlier versions are in the <a href="https://github.com/michalsarna/creatorapps/commits/main/privacy.py">history of the page</a>.</p>
+  <p>Questions: <a href="https://github.com/michalsarna/creatorapps/discussions/new?category=general">write in the discussions</a> (public), or use a <a href="https://github.com/michalsarna/LightCreator/security/advisories/new">private report on GitHub</a> for something that should not be public.</p>
+</main>
+
+<footer class="wrap foot">
+  <span>Made by Michał Sarna · MIT or Apache-2.0</span>
+  <span><a href="../">Creator Apps</a> · <a href="https://github.com/michalsarna/creatorapps/discussions/new?category=general">Contact</a></span>
+</footer>
+</body>
+</html>

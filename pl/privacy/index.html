@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności · LightCreator, MillCreator, PenCreator, BaseCreator</title>
+<meta name="description" content="Co LightCreator, MillCreator, PenCreator i BaseCreator zapisują na Twoim komputerze, co wysyłają przez sieć i jak to usunąć.">
+<link rel="canonical" href="https://michalsarna.github.io/creatorapps/pl/privacy/">
+<link rel="alternate" hreflang="en" href="https://michalsarna.github.io/creatorapps/privacy/">
+<link rel="alternate" hreflang="pl" href="https://michalsarna.github.io/creatorapps/pl/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://michalsarna.github.io/creatorapps/privacy/">
+<meta name="theme-color" content="#1f2125">
+<link rel="icon" href="../../img/favicon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../"><img src="../../img/basecreator.png" alt="" width="32" height="32">Creator Apps</a>
+    <nav></nav>
+    <a class="lang" href="../../privacy/" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+
+<main id="main" class="wrap legal">
+  <h1>Polityka prywatności</h1>
+  <p class="note">LightCreator · MillCreator · PenCreator · BaseCreator. Obowiązuje od 19 grudnia 2026.</p>
+  <p>Ta polityka dotyczy programów LightCreator, MillCreator, PenCreator i BaseCreator, ich oficjalnych wtyczek oraz tej strony. W skrócie: <strong>Twoje dane zostają na Twoim komputerze</strong>. Nie ma konta, telemetrii, reklam ani statystyk, a autor nie otrzymuje z programów Twoich projektów, ustawień, zdjęć ani żadnych innych danych.</p>
+  <h2>Kto odpowiada</h2>
+  <p>Programy tworzy Michał Sarna jako wolne oprogramowanie o otwartym kodzie. Działają na Twoim komputerze i nie mają własnego serwera, więc autor nie zbiera z nich, nie przechowuje, nie sprzedaje ani nie udostępnia danych osobowych. Możesz to sprawdzić w kodzie źródłowym: <a href="https://github.com/michalsarna/LightCreator">LightCreator</a>, <a href="https://github.com/michalsarna/MillCreator">MillCreator</a>, <a href="https://github.com/michalsarna/PenCreator">PenCreator</a>, <a href="https://github.com/michalsarna/baseCreator">BaseCreator</a>.</p>
+  <h2>Co jest zapisywane na Twoim komputerze</h2>
+  <p>Programy trzymają to, co jest im potrzebne do pracy, w jednym wspólnym folderze:</p>
+  <div class="table"><table><thead><tr><th scope="col">System</th><th scope="col">Folder</th></tr></thead><tbody><tr><td>Windows</td><td><code>%APPDATA%\baseCreator</code></td></tr><tr><td>macOS</td><td><code>~/Library/Application Support/baseCreator</code></td></tr><tr><td>Linux, FreeBSD</td><td><code>$XDG_DATA_HOME/baseCreator</code>, <code>~/.local/share/baseCreator</code></td></tr></tbody></table></div>
+  <ul><li><strong>Ustawienia</strong> każdego programu (<code>apps/&lt;program&gt;/app.ron</code>): język i wygląd, rozmiar okna oraz lista ostatnio otwieranych plików ze ścieżkami.</li><li><strong>Urządzenia</strong>, w tym samym pliku: nazwa i ustawienia maszyn, port szeregowy lub adres sieciowy oraz adresy i ustawienia kamer. Adres kamery lub maszyny, w którym jest nazwa użytkownika i hasło, jest zapisany tak, jak go wpiszesz, bez szyfrowania.</li><li><strong>Imię i nazwisko, adres e-mail i dowolny tekst</strong> (<code>author.json</code>), tylko jeśli je wpiszesz w <em>Opcje programu → Autor</em>.</li><li><strong>Niezapisana praca</strong>: plik odzyskiwania dla rysunku, który nie ma jeszcze pliku. Znika po zapisaniu lub odrzuceniu rysunku.</li><li><strong>Biblioteki</strong>: galeria clipartów, materiały, frezy lub pisaki, presety warstw, zapisane pozycje, urządzenia sterujące, wtyczki i kopie ustawień sterownika.</li><li><strong>Zdjęcia i filmy</strong> projektu, który nie ma jeszcze pliku (<code>camera</code>).</li></ul>
+  <h2>Co jest w plikach, które zapisujesz</h2>
+  <p>Projekty, G-code, eksporty, kopie zapasowe i nagrania zapisują się tam, gdzie wskażesz. Zanim je komuś przekażesz, pomyśl, co w nich jest:</p>
+  <ul><li><strong>Projekt</strong> (<code>.cre</code>) zawiera rysunek, notatki, ustawienia warstw, nazwę i rozmiar maszyny, dla której powstał, mały obrazek rysunku oraz informację, kto go utworzył i edytował: program, jego wersję, czas i, jeśli je ustawisz, imię i nazwisko, adres e-mail oraz dowolny tekst. Adres i port maszyny ani adresy kamer nie są w nim zapisywane. Projekt można zabezpieczyć hasłem; jest wtedy zaszyfrowany.</li><li><strong>Kopia zapasowa</strong> (<em>Pomoc → Pobierz kopię zapasową…</em>) zawiera ustawienia, w tym urządzenia, adresy kamer i ostatnie pliki, oraz galerię clipartów.</li><li><strong>Diagnostyka</strong> (<em>Pomoc → Eksportuj diagnostykę (zip)…</em>, w LightCreatorze, MillCreatorze i PenCreatorze) zawiera wersję, ustawienia urządzenia i jego sterownika, komunikaty wymieniane z maszyną oraz otwarty projekt (LightCreator) lub ostatni G-code (MillCreator, PenCreator). LightCreator ukrywa hasła w adresach; <strong>MillCreator i PenCreator zapisują adresy kamer tak, jak je wpiszesz, razem z hasłem, jeśli w nich jest</strong>, więc przejrzyj plik, zanim go komuś przekażesz. Program tylko zapisuje plik; nigdzie go nie wysyła, trafi do innych tylko wtedy, gdy sam dołączysz go do zgłoszenia.</li></ul>
+  <h2>Kamery i nagrania</h2>
+  <p>Kamera jest używana tylko wtedy, gdy ją ustawisz, a jej obraz jest odczytywany tylko dla widoku z kamery, nakładki pod rysunkiem, nagrań, które włączysz, i wbudowanego serwera WWW opisanego niżej. Obraz nakładki jest zapisywany w projekcie razem z rysunkiem. Obraz jest przetwarzany na Twoim komputerze. Zdjęcia, zdjęcia poklatkowe i filmy zapisują się obok projektu lub w wybranym folderze i nigdy nie są wysyłane. Z kamerą w Twojej sieci (RTSP, HTTP i inne) komputer łączy się bezpośrednio, pod wpisanym adresem; połączenie jest tak prywatne, jak pozwala na to kamera, a wiele kamer przesyła obraz i hasło bez szyfrowania. Jeśli kamera pokazuje ludzi, to Ty odpowiadasz za poinformowanie ich i przestrzeganie prawa swojego kraju.</p>
+  <h2>Co jest wysyłane przez sieć</h2>
+  <p>Programy działają bez internetu. Łączą się tylko tutaj:</p>
+  <div class="table"><table><thead><tr><th scope="col">Kiedy</th><th scope="col">Dokąd</th><th scope="col">Co jest wysyłane</th></tr></thead><tbody><tr><td>Program startuje albo wybierasz <em>Sprawdź aktualizacje…</em></td><td>api.github.com (GitHub)</td><td>Pytanie o najnowsze wydanie, z nazwą programu. Można to wyłączyć w <em>Opcjach programu</em>.</td></tr><tr><td>Program startuje albo otwierasz listę wtyczek</td><td>michalsarna.github.io (GitHub Pages)</td><td>Prośba o listę oficjalnych wtyczek i o wtyczkę, którą chcesz zainstalować. Sprawdzanie przy starcie można wyłączyć w oknie <em>Wtyczki</em>.</td></tr><tr><td>Szukasz clipartów w internecie</td><td>api.iconify.design (Iconify)</td><td>Szukane słowa i prośby o znalezione obrazki.</td></tr><tr><td>Pobierasz obrazek z adresu</td><td>Wpisany adres</td><td>Prośba o ten plik.</td></tr><tr><td>Łączysz się z maszyną lub kamerą</td><td>Ustawiony port szeregowy lub adres sieciowy</td><td>Polecenia i zadanie; kamera dostaje nazwę użytkownika i hasło, jeśli są w jej adresie.</td></tr><tr><td>Klikasz odnośnik (pomoc, pobieranie, film…)</td><td>Twoja przeglądarka</td><td>Przeglądarka otwiera stronę.</td></tr></tbody></table></div>
+  <p>Jak przy każdym połączeniu, serwer, z którym się łączysz, widzi Twój adres IP. Żadne z tych zapytań do GitHuba i Iconify nie zawiera Twoich rysunków, plików, ustawień, imienia i nazwiska ani adresu e-mail. O tym, co te usługi robią z zapytaniami, mówią ich własne zasady: zobacz <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">oświadczenie GitHuba o prywatności</a> i <a href="https://iconify.design/">Iconify</a>.</p>
+  <h2>Wbudowany serwer WWW</h2>
+  <p>Każdy program ma mały serwer WWW, który jest <strong>wyłączony, dopóki go nie włączysz</strong>. Pokazuje stan maszyny, projekt (nazwę, opis i obrazek) i kamery (nazwy, obraz oraz wpisany adres, razem z hasłem, jeśli w nim jest), a także pozwala zatrzymać lub przesunąć maszynę. Odpowiada tylko na Twoim komputerze, chyba że dopuścisz inne komputery w sieci, a każde zapytanie wymaga hasła dostępu. Połączenie nie jest szyfrowane, więc dopuszczaj je tylko w zaufanej sieci i najpierw zmień hasło. Nic nie trafia do autora ani na żaden inny serwer.</p>
+  <h2>Asystenci AI (MCP)</h2>
+  <p>Jeśli ustawisz asystenta AI tak, by uruchamiał program jako serwer MCP, asystent może tworzyć i czytać rysunki oraz otwierać i zapisywać projekty. Sam program nic w tym celu nie wysyła przez sieć, ale tym, co asystent przeczyta, zajmuje się asystent i stojąca za nim firma, według swoich zasad. Można to wyłączyć w <em>Opcjach programu</em>.</p>
+  <h2>Wtyczki</h2>
+  <p>Wtyczki to małe skrypty, które działają wewnątrz programu i nie mają dostępu do sieci ani do Twoich plików, poza plikiem, który nimi otworzysz.</p>
+  <h2>Jak długo to zostaje i jak to usunąć</h2>
+  <ul><li>Wszystko zostaje na Twoim komputerze, dopóki tego nie usuniesz. Odinstalowanie programu nie usuwa ustawień, żeby były na miejscu po ponownej instalacji.</li><li>Aby usunąć dane jednego programu, zamknij go i usuń jego folder w <code>apps</code>; aby usunąć wszystko, usuń cały folder <code>baseCreator</code>. Położenie folderu jest podane wyżej.</li><li>Listę ostatnich plików można wyczyścić w menu <em>Otwórz ostatnie</em>. Imię i nazwisko oraz adres e-mail można usunąć w <em>Opcje programu → Autor</em>; w projektach zapisanych wcześniej zostają, dopóki nie zmienisz lub nie usuniesz tych plików.</li><li>Pliki zapisane gdzie indziej (projekty, eksporty, kopie zapasowe, nagrania) usuwasz sam.</li></ul>
+  <p>Autor nie ma żadnych danych o Tobie z programów, więc po jego stronie nie ma czego udostępniać, poprawiać ani usuwać.</p>
+  <h2>Ta strona i zgłoszenia na GitHubie</h2>
+  <p>Ta strona nie ma ciasteczek, statystyk ani formularzy. Zapamiętuje w przeglądarce wybrany język. Działa na GitHub Pages, a GitHub może zapisywać adresy IP odwiedzających. Zgłoszenie lub dyskusja na GitHubie są publiczne i przechowuje je GitHub według swojego oświadczenia o prywatności; przejrzyj to, co dołączasz.</p>
+  <h2>Dzieci</h2>
+  <p>Programy są narzędziami dla wszystkich i świadomie nie zbierają informacji od nikogo, także od dzieci.</p>
+  <h2>Zmiany i pytania</h2>
+  <p>Gdy programy zaczną zapisywać lub wysyłać coś nowego, ta strona zostanie zmieniona i dostanie nową datę. Wcześniejsze wersje są w <a href="https://github.com/michalsarna/creatorapps/commits/main/privacy.py">historii strony</a>.</p>
+  <p>Pytania: <a href="https://github.com/michalsarna/creatorapps/discussions/new?category=general">napisz w dyskusjach</a> (publicznie) albo użyj <a href="https://github.com/michalsarna/LightCreator/security/advisories/new">prywatnego zgłoszenia na GitHubie</a>, jeśli coś nie powinno być publiczne.</p>
+</main>
+
+<footer class="wrap foot">
+  <span>Autor: Michał Sarna · MIT lub Apache-2.0</span>
+  <span><a href="../">Creator Apps</a> · <a href="https://github.com/michalsarna/creatorapps/discussions/new?category=general">Kontakt</a></span>
+</footer>
+</body>
+</html>

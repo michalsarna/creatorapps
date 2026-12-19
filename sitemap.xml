@@ -10,4 +10,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://michalsarna.github.io/creatorapps/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://michalsarna.github.io/creatorapps/pl/"/>
   </url>
+  <url>
+    <loc>https://michalsarna.github.io/creatorapps/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://michalsarna.github.io/creatorapps/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://michalsarna.github.io/creatorapps/pl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://michalsarna.github.io/creatorapps/pl/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://michalsarna.github.io/creatorapps/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://michalsarna.github.io/creatorapps/pl/privacy/"/>
+  </url>
 </urlset>
